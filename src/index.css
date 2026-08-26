@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-sc {
+    font-family: 'Noto Serif SC', 'Playfair Display', serif;
+  }
+  .font-sans-sc {
+    font-family: 'Noto Sans SC', 'Plus Jakarta Sans', sans-serif;
+  }
+  .font-display {
+    font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  }
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 150, 150, 0.4);
+}
+
+/* Card 3:4 aspect ratio helper */
+.aspect-card {
+  aspect-ratio: 3 / 4;
+}
